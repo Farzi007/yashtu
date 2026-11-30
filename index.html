@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="Good journeys are better shared. Find a shared airport ride with Yashtu.">
+  <title>Yashtu — Good journeys are better shared</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Yashtu home">
+      <svg class="brand-mark" viewBox="0 0 300 230" role="img" aria-label="Yashtu geometric Y symbol" xmlns="http://www.w3.org/2000/svg">
+        <path d="M74 0H286C296 0 300 8 292 16L185 122C181 126 177 126 173 122L67 16C59 8 64 0 74 0Z" fill="currentColor"/>
+        <path d="M10 58C5 54 0 58 0 66V230H148V171C148 166 146 162 142 159L10 58Z" fill="currentColor"/>
+      </svg>
+      <span class="brand-wordmark">Yashtu</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#why-yashtu">Why Yashtu</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <a class="header-cta" href="#find-ride">Find a ride <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A better way to get there</p>
+        <h1>Good journeys<br>are better <em>shared.</em></h1>
+        <p class="hero-intro">Going to the airport? Find people heading your way and make the ride a little lighter — on your wallet and your day.</p>
+        <a class="primary-button" href="#find-ride">Find your shared ride <span aria-hidden="true">↗</span></a>
+        <div class="airport-note">
+          <svg class="airport-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 20H21M5 20V9L12 4L19 9V20M9 20V14H15V20M8 10H8.01M16 10H16.01" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Starting with Bengaluru airport</span>
+          <span class="airport-code">BLR</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/yashtu-journey.jpg" alt="Travellers sharing a relaxed, friendly car journey">
+        <div class="image-caption">
+          <span class="caption-index">01 / THE JOURNEY</span>
+          <span>Same way. Better together.</span>
+        </div>
+        <div class="floating-note"><span class="spark">✳</span><span>There's room<br>for one more.</span></div>
+      </div>
+      <div class="hero-bottomline"><span>LESS SOLO TRAVEL</span><span class="bottomline-rule"></span><span>MORE SHARED MOMENTS</span></div>
+    </section>
+
+    <section class="booking-section" id="find-ride">
+      <div class="section-kicker">01 — START YOUR JOURNEY</div>
+      <div class="booking-heading">
+        <h2>Where are you <em>headed?</em></h2>
+        <p>Find a seat with people travelling your way.</p>
+      </div>
+      <form class="ride-form" id="ride-form">
+        <div class="direction-switch" role="group" aria-label="Journey direction">
+          <button type="button" class="direction-option active" data-direction="to" aria-pressed="true">To the airport</button>
+          <button type="button" class="direction-option" data-direction="from" aria-pressed="false">From the airport</button>
+        </div>
+        <div class="form-fields">
+          <label class="field">
+            <span class="field-label">YOUR PICKUP AREA</span>
+            <span class="field-control"><span class="field-icon">⌖</span><input id="pickup" name="pickup" placeholder="Where should we pick you up?" required></span>
+          </label>
+          <label class="field">
+            <span class="field-label">YOUR DESTINATION</span>
+            <span class="field-control"><span class="field-icon">◎</span><input id="destination" name="destination" placeholder="Where are you going?" required></span>
+          </label>
+          <label class="field date-field">
+            <span class="field-label">TRAVEL DATE</span>
+            <span class="field-control"><span class="field-icon">▦</span><input id="travel-date" name="date" type="date" required></span>
+          </label>
+          <button class="search-button" type="submit">Explore rides <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="form-disclaimer">You're exploring availability — no seat is booked at this stage.</p>
+        <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="story-section" id="why-yashtu">
+      <div class="story-image">
+        <img src="assets/yashtu-journey.jpg" alt="Passengers enjoying a shared journey" loading="lazy">
+        <span class="vertical-label">A LITTLE MORE HUMAN</span>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE YASHTU WAY</p>
+        <h2>Not every journey<br>has to be a <em>solo one.</em></h2>
+        <p>Airport rides can feel like a long stretch between here and there. Sharing the way makes it easier to split the cost — and leaves room for the unexpected conversations in between.</p>
+        <a class="text-link" href="#how-it-works">Here's how it works <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-kicker">02 — SIMPLE BY DESIGN</div>
+      <div class="how-top">
+        <h2>A seat is just<br>the <em>beginning.</em></h2>
+        <p>Yashtu brings people travelling in the same direction together, then helps coordinate the ride.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-number">01</span>
+          <div class="step-icon">↗</div>
+          <h3>Choose your way</h3>
+          <p>Enter your route and travel date to explore shared ride options.</p>
+        </article>
+        <article class="step">
+          <span class="step-number">02</span>
+          <div class="step-icon">＋</div>
+          <h3>Block a seat</h3>
+          <p>Request a seat while Yashtu finds other passengers travelling your way.</p>
+        </article>
+        <article class="step">
+          <span class="step-number">03</span>
+          <div class="step-icon">✓</div>
+          <h3>Ride when ready</h3>
+          <p>When the group is ready and a driver accepts, the booking moves forward.</p>
+        </article>
+      </div>
+      <p class="small-print">If a complete group cannot be formed, the reservation payment is refunded. Exact group and timing rules will be shown before a seat is blocked.</p>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="section-kicker">03 — QUESTIONS</div>
+      <div class="how-top">
+        <h2>Good to <em>know.</em></h2>
+        <p>The basics, in plain language.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What is Yashtu?</summary>
+          <p>Yashtu helps people travelling to or from Bengaluru airport share a ride with others going the same way, so the cost is easier to split.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does sharing a ride work?</summary>
+          <p>Enter your pickup area, destination and travel date, then request a seat while Yashtu looks for others travelling your way. The ride moves forward once the group is ready and a driver accepts.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens to my payment if a group isn't formed?</summary>
+          <p>If a complete group cannot be formed, the reservation payment is refunded.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I have to talk to the other passengers?</summary>
+          <p>No. Sharing the ride is the point; conversation is entirely optional.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I book a ride now?</summary>
+          <p>Yashtu is starting with Bengaluru airport. You can explore rides today, but bookings are not enabled yet.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-mark">Y.</div>
+      <p class="eyebrow">THE GOOD PART IS THE JOURNEY</p>
+      <h2>Same way.<br><em>Better together.</em></h2>
+      <a class="light-button" href="#find-ride">Find your shared ride <span aria-hidden="true">↗</span></a>
+      <p class="closing-tagline">Good journeys are better shared.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#" aria-label="Yashtu home">
+      <svg class="brand-mark" viewBox="0 0 300 230" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <path d="M74 0H286C296 0 300 8 292 16L185 122C181 126 177 126 173 122L67 16C59 8 64 0 74 0Z" fill="currentColor"/>
+        <path d="M10 58C5 54 0 58 0 66V230H148V171C148 166 146 162 142 159L10 58Z" fill="currentColor"/>
+      </svg>
+      <span class="brand-wordmark">Yashtu</span>
+    </a>
+    <span>Starting in Bengaluru, India</span>
+    <span>© <span id="year"></span> Yashtu</span>
+  </footer>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how-it-works">How it works</a>
+    <a href="#why-yashtu">Why Yashtu</a>
+    <a href="#faq">FAQs</a>
+    <a href="#find-ride">Find a ride ↗</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
